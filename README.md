@@ -1,5 +1,6 @@
 # calculator
 
+"My Flutter Calculator"
 A new Flutter project.
 
 ## Getting Started
